@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Service - Trinity Car Wash</title>
+    <meta name="description" content="Book a car wash at Trinity Car Wash. Choose Express Hand Wash, Full Valet or Premium Detail. Fast, friendly service in Phoenix, Durban.">
+    <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Trinity Car Wash",
+      "url": "https://example.com/",
+      "logo": "images/IMG_20250708_200606_920.webp",
+      "telephone": "(031) 000-0000"
+    }
+    </script>
+</head>
+<body>
+    <header>
+        <div class="header-flex fade-in">
+            <img src="images/IMG_20250708_200606_920.webp" alt="Trinity Car Wash Logo" class="logo-img">
+            <div class="header-title">
+                <h1>Book a Service</h1>
+                <p class="subtitle">Booking a Clean Car is Fun!</p>
+            </div>
+        </div>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="enquiry.html">Book</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+    </nav>
+    <main>
+        <section class="center pop-in">
+            <h2>Book Your Car Wash</h2>
+            <p>Fill in the form below and our team will confirm your booking shortly. For urgent bookings, call us directly!<br>We can't wait to make your car sparkle!</p>
+        </section>
+    <form id="enquiryForm" class="two-column form-container" action="/submit-enquiry" method="POST" novalidate>
+            <div>
+                <h3>Personal Details</h3>
+                <label for="name">Full Name</label>
+                <input id="name" name="name" type="text" required minlength="3" pattern="[A-Za-z ]{3,50}" title="Please enter a valid name (minimum 3 characters)">
+                <label for="phone">Phone Number</label>
+                <input id="phone" name="phone" type="tel" required pattern="\(\d{3}\) \d{3}-\d{4}" title="Please enter a valid phone number in format: (031) XXX-XXXX">
+                <label for="email">Email Address</label>
+                <input id="email" name="email" type="email" pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" title="Please enter a valid email address">
+            </div>
+            <div>
+                <h3>Booking Details</h3>
+                <label for="service">Select Service</label>
+                <select id="service" name="service" required>
+                    <option value="">Choose a service</option>
+                    <option value="basic">Express Hand Wash - R80</option>
+                    <option value="valet">Full Valet - R150</option>
+                    <option value="premium">Premium Detail - R250</option>
+                </select>
+                <div id="price-display" class="price-tag"></div>
+                
+                <!-- Service Details Sections -->
+                <div id="basic-details" class="service-details">
+                    <h4>Express Hand Wash</h4>
+                    <ul>
+                        <li>Exterior hand wash</li>
+                        <li>Wheel cleaning</li>
+                        <li>Window cleaning</li>
+                        <li>Tire dressing</li>
+                        <li>Quick interior vacuum</li>
+                    </ul>
+                    <p>Duration: ~45 minutes</p>
+                </div>
+                
+                <div id="valet-details" class="service-details">
+                    <h4>Full Valet</h4>
+                    <ul>
+                        <li>Complete hand wash</li>
+                        <li>Interior deep cleaning</li>
+                        <li>Seat and carpet shampooing</li>
+                        <li>Dashboard and trim cleaning</li>
+                        <li>Air freshening</li>
+                        <li>Paint protection</li>
+                    </ul>
+                    <p>Duration: ~2 hours</p>
+                </div>
+                
+                <div id="premium-details" class="service-details">
+                    <h4>Premium Detail</h4>
+                    <ul>
+                        <li>Everything in Full Valet</li>
+                        <li>Clay bar treatment</li>
+                        <li>Machine polish</li>
+                        <li>Paint sealant</li>
+                        <li>Leather conditioning</li>
+                        <li>Engine bay cleaning</li>
+                        <li>Headlight restoration</li>
+                    </ul>
+                    <p>Duration: ~4 hours</p>
+                </div>
+                
+                <label for="vehicle">Vehicle Type</label>
+                <input id="vehicle" name="vehicle" type="text" required pattern="[A-Za-z0-9 -]+" title="Please enter your vehicle make and model">
+                
+                <label for="date">Preferred Date</label>
+                <input id="date" name="date" type="date" required>
+                
+                <label for="time">Preferred Time</label>
+                <input id="time" name="time" type="time" required min="08:00" max="17:00" step="1800" title="Please select a time between 8:00 AM and 5:00 PM">
+                
+                <label for="instructions">Special Instructions (optional)</label>
+                <textarea id="instructions" name="instructions" maxlength="500" placeholder="Any special requirements or notes about your vehicle"></textarea>
+            </div>
+            <div class="center full-width">
+                <button type="submit" class="submit-btn">Book Appointment</button>
+            </div>
+        </form>
+        <section class="card center fade-in">
+            <h3>Need Help?</h3>
+            <p>Call us at (031) 000-0000 or email info@trinitycarwash.co.za for assistance with your booking. We’re always happy to chat!</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Trinity Car Wash. All rights reserved. | Clayfield, Phoenix, Durban</p>
+    </footer>
+    <script src="scripts.js"></script>
+</body>
+</html>

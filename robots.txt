@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /about.html
+Allow: /services.html
+Allow: /contact.html
+Allow: /enquiry.html
+
+Disallow: /images/*.psd
+Disallow: /images/*.ai
+Disallow: /*.sql
+Disallow: /*.config
+Disallow: /cgi-bin/
+Disallow: /tmp/
+
+Sitemap: https://example.com/sitemap.xml

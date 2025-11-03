@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - Trinity Car Wash</title>
+    <meta name="description" content="Services at Trinity Car Wash — Express Hand Wash, Full Valet, Premium Detail and Fleet packages in Phoenix, Durban. See prices & book online.">
+    <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Trinity Car Wash",
+      "url": "https://example.com/",
+      "logo": "images/IMG_20250708_200606_920.webp",
+      "telephone": "(031) 000-0000"
+    }
+    </script>
+    <script src="js/services-data.js" defer></script>
+    <script src="js/services.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header-flex fade-in">
+            <img src="images/IMG_20250708_200606_920.webp" alt="Trinity Car Wash Logo" class="logo-img">
+            <div class="header-title">
+                <h1>Our Services</h1>
+                <p class="subtitle">Car Care, The Fun Way!</p>
+            </div>
+        </div>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="enquiry.html">Book</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+    </nav>
+    <main>
+        <section class="card">
+            <div id="services-controls" class="flex-container">
+                <input id="service-search" type="search" placeholder="Search services (e.g. valet, wash)" class="form-control">
+                <select id="service-category" class="form-select" aria-label="Filter by service category">
+                    <option value="all">All Services</option>
+                    <option value="wash">Basic Wash</option>
+                    <option value="premium-wash">Premium Wash</option>
+                    <option value="protection">Paint Protection</option>
+                    <option value="valet">Valet Services</option>
+                    <option value="detail">Detailing</option>
+                    <option value="specialty">Specialty Services</option>
+                    <option value="subscription">Maintenance Plans</option>
+                    <option value="fleet">Fleet Services</option>
+                </select>
+                <select id="service-sort" class="form-select" aria-label="Sort services by">
+                    <option value="name">Sort by Name</option>
+                    <option value="price">Sort by Price</option>
+                </select>
+            </div>
+        </section>
+        
+        <section id="services-list" class="services-grid"></section>
+        
+        <section class="card">
+            <h3>Service Details (tap to expand)</h3>
+            <div class="accordion">
+                <div class="accordion-item">
+                    <div class="accordion-header">Express Hand Wash — R80</div>
+                    <div class="accordion-panel">
+                        <p>Quick and effective for daily maintenance:</p>
+                        <ul>
+                            <li>Exterior hand wash and dry</li>
+                            <li>Interior vacuum</li>
+                            <li>Window & mirror cleaning</li>
+                            <li>Basic interior wipe down</li>
+                            <li>Tire dressing</li>
+                            <li>Duration: 45 minutes</li>
+                        </ul>
+                        <p><strong>Perfect for:</strong> Regular maintenance and quick refreshes</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">Meguiar's Signature Wash — R140</div>
+                    <div class="accordion-panel">
+                        <p>Premium wash using professional Meguiar's products:</p>
+                        <ul>
+                            <li>Premium Meguiar's cleaning products</li>
+                            <li>Paint surface decontamination</li>
+                            <li>Clay bar treatment</li>
+                            <li>Spray wax protection</li>
+                            <li>Premium wheel cleaning</li>
+                            <li>Duration: 1.5 hours</li>
+                        </ul>
+                        <p><strong>Perfect for:</strong> Paint maintenance and protection</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">Ceramic Coating Protection — R350</div>
+                    <div class="accordion-panel">
+                        <p>Professional ceramic coating application:</p>
+                        <ul>
+                            <li>Paint correction prep</li>
+                            <li>Professional ceramic coating</li>
+                            <li>12-month protection guarantee</li>
+                            <li>Hydrophobic properties</li>
+                            <li>UV protection</li>
+                            <li>Duration: 5 hours</li>
+                        </ul>
+                        <p><strong>Perfect for:</strong> Long-term paint protection</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">Full Valet — R150</div>
+                    <div class="accordion-panel">
+                        <p>Complete interior and exterior valet:</p>
+                        <ul>
+                            <li>Deep interior cleaning</li>
+                            <li>Leather/upholstery cleaning</li>
+                            <li>Dashboard and trim treatment</li>
+                            <li>Tire & wheel detailing</li>
+                            <li>Air freshening</li>
+                            <li>Duration: 2 hours</li>
+                        </ul>
+                        <p><strong>Perfect for:</strong> Regular deep cleaning</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">Premium Detail — R250</div>
+                    <div class="accordion-panel">
+                        <p>Comprehensive detailing package:</p>
+                        <ul>
+                            <li>Two-stage paint correction</li>
+                            <li>Interior deep clean</li>
+                            <li>Engine bay detailing</li>
+                            <li>Paint sealant application</li>
+                            <li>Glass polish</li>
+                            <li>Duration: 4 hours</li>
+                        </ul>
+                        <p><strong>Perfect for:</strong> Show cars and luxury vehicles</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">Executive Detail — R450</div>
+                    <div class="accordion-panel">
+                        <p>Ultimate detailing experience:</p>
+                        <ul>
+                            <li>Three-stage paint correction</li>
+                            <li>Ceramic coating application</li>
+                            <li>Leather restoration</li>
+                            <li>Wheel removal & coating</li>
+                            <li>Paint protection film</li>
+                            <li>Duration: 6-8 hours</li>
+                        </ul>
+                        <p><strong>Perfect for:</strong> Luxury and exotic vehicles</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">Monthly Maintenance — R120</div>
+                    <div class="accordion-panel">
+                        <p>Regular care package:</p>
+                        <ul>
+                            <li>Monthly scheduled service</li>
+                            <li>Priority booking</li>
+                            <li>Paint inspection</li>
+                            <li>Quick interior refresh</li>
+                            <li>Status report</li>
+                            <li>Duration: 1.5 hours</li>
+                        </ul>
+                        <p><strong>Perfect for:</strong> Maintaining vehicle condition</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">Leather Treatment — R180</div>
+                    <div class="accordion-panel">
+                        <p>Specialized leather care:</p>
+                        <ul>
+                            <li>Deep leather cleaning</li>
+                            <li>Conditioning treatment</li>
+                            <li>UV protection</li>
+                            <li>Crack repair</li>
+                            <li>Color restoration</li>
+                            <li>Duration: 2 hours</li>
+                        </ul>
+                        <p><strong>Perfect for:</strong> Leather interior restoration</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">Paint Correction — R280</div>
+                    <div class="accordion-panel">
+                        <p>Professional paint restoration:</p>
+                        <ul>
+                            <li>Swirl mark removal</li>
+                            <li>Scratch correction</li>
+                            <li>Paint depth analysis</li>
+                            <li>Multi-stage polishing</li>
+                            <li>Paint sealant</li>
+                            <li>Duration: 4-6 hours</li>
+                        </ul>
+                        <p><strong>Perfect for:</strong> Restoring paint condition</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">Fleet & Corporate</div>
+                    <div class="accordion-panel">
+                        <p>Custom fleet solutions:</p>
+                        <ul>
+                            <li>Volume pricing</li>
+                            <li>Scheduled maintenance</li>
+                            <li>Mobile service available</li>
+                            <li>Monthly billing</li>
+                            <li>Detailed reporting</li>
+                            <li>Custom packages</li>
+                        </ul>
+                        <p><strong>Perfect for:</strong> Business fleets</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="card center pop-in">
+            <h3>Want Something Extra?</h3>
+            <p>We love a challenge! Ask us about custom detailing, paint protection, or business fleet solutions. Let's make your car the star!</p>
+        </section>
+        
+        <div class="center mt-2">
+            <a href="enquiry.html" class="button">Book Your Service Now</a>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2025 Trinity Car Wash. All rights reserved. | Clayfield, Phoenix, Durban</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Trinity Car Wash</title>
+    <meta name="description" content="Visit Trinity Car Wash in Phoenix, Durban for professional car wash services. Located on Clayfield Drive, we offer premium detailing, hand wash, and valet services. Open Mon-Fri 8AM-5PM, Sat 8AM-2PM.">
+    <!-- Essential Open Graph Meta Tags -->
+    <meta property="og:title" content="Trinity Car Wash - Professional Car Wash Services in Phoenix, Durban">
+    <meta property="og:description" content="Premium car wash services in Phoenix, Durban. Hand wash starting from R80. Visit us on Clayfield Drive for professional auto detailing and valet services.">
+    <meta property="og:image" content="images/IMG_20250708_200606_920.webp">
+    
+    <link rel="stylesheet" href="style.css">
+    <!-- Leaflet CSS for interactive map (no API key required) -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Trinity Car Wash",
+      "image": "images/IMG_20250708_200606_920.webp",
+      "url": "https://example.com/",
+      "telephone": "(031) 000-0000",
+      "priceRange": "R80-R250",
+      "description": "Professional car wash services in Phoenix, Durban. Hand wash, valet and premium detailing.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Clayfield Drive",
+        "addressLocality": "Phoenix",
+        "addressRegion": "KwaZulu-Natal",
+        "postalCode": "4068",
+        "addressCountry": "ZA"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "-29.8035",
+        "longitude": "30.9950"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "08:00",
+          "closes": "17:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "08:00",
+          "closes": "14:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.facebook.com/61559078169330"
+      ]
+    }
+    </script>
+    </head>
+<body>
+    <header>
+        <div class="header-flex fade-in">
+            <img src="images/IMG_20250708_200606_920.webp" alt="Trinity Car Wash Logo" class="logo-img">
+            <div class="header-title">
+                <h1>Contact Trinity Car Wash</h1>
+                <p class="subtitle">Let’s Connect & Make Your Day Brighter!</p>
+            </div>
+        </div>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="enquiry.html">Book</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+    </nav>
+    <main>
+        <section class="two-column mb-2">
+            <div class="contact-info slide-in-left">
+                <h2>Visit Us</h2>
+                <address>
+                    <strong>Trinity Car Wash</strong><br>
+                    Clayfield Drive<br>
+                    Phoenix, Durban 4068<br>
+                    KwaZulu-Natal, South Africa
+                </address>
+                
+                <!-- Map: Leaflet will initialize this div -->
+                <div id="map" aria-hidden="false"></div>
+                
+                <div class="operating-hours">
+                    <h3>Operating Hours</h3>
+                    <ul>
+                        <li>Monday to Friday: 8:00 AM – 5:00 PM</li>
+                        <li>Saturday: 8:00 AM – 2:00 PM</li>
+                        <li>Sunday: Closed</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="contact-info slide-in-right">
+                <h2>Get in Touch</h2>
+                <ul class="contact-details">
+                    <li>
+                        <strong>Phone</strong>
+                        <span>(031) 000-0000</span>
+                    </li>
+                    <li>
+                        <strong>WhatsApp</strong>
+                        <span>(061) 000-0000</span>
+                    </li>
+                    <li>
+                        <strong>Email</strong>
+                        <a href="mailto:info@trinitycarwash.co.za">info@trinitycarwash.co.za</a>
+                    </li>
+                </ul>
+                
+                <div class="social-media">
+                    <h3>Connect With Us</h3>
+                    <p>
+                        Follow us on <a href="#" class="social-link">Facebook</a> for exclusive deals, updates, and behind-the-scenes content!
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="contact-message bounce-in">
+            <h3>We'd Love to Hear from You</h3>
+            <p>Have questions about our services? Need a special arrangement? Or just want to say hello? Our friendly team is here to help make your car care experience exceptional!</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Trinity Car Wash. All rights reserved. | Clayfield, Phoenix, Durban</p>
+    </footer>
+</body>
+    <!-- Leaflet JS and site scripts -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="scripts.js"></script>
+</html>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trinity Car Wash - Home</title>
+    <meta name="description" content="Trinity Car Wash — family-owned car wash in Phoenix, Durban. We offer hand washes, full valet, premium detailing & easy online booking.">
+    <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Trinity Car Wash",
+      "url": "https://example.com/",
+      "logo": "images/IMG_20250708_200606_920.webp",
+      "telephone": "(031) 000-0000",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Clayfield Drive",
+        "addressLocality": "Phoenix",
+        "addressRegion": "Durban",
+        "postalCode": "4068",
+        "addressCountry": "ZA"
+      },
+      "sameAs": ["https://www.facebook.com/61559078169330"]
+    }
+    </script>
+</head>
+<body>
+    <header>
+        <div class="header-flex fade-in">
+            <img src="images/IMG_20250708_200606_920.webp" alt="Trinity Car Wash Logo" class="logo-img">
+            <div class="header-title">
+                <h1>Trinity Car Wash</h1>
+                <p class="subtitle">Where Clean Cars & Happy People Shine!</p>
+            </div>
+        </div>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="enquiry.html">Book</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+    </nav>
+    <main>
+        <section class="hero pop-in">
+                <div class="hero-text white-text">
+                <h2>Welcome to Trinity Car Wash — Best car wash in Phoenix, Durban</h2>
+                <p class="lead">Ready for a car wash in Durban that’s actually fun? We’re all about shiny cars, big smiles and professional hand washes, valet services and premium detailing. Book online or drop by Clayfield Drive.</p>
+                <ul>
+                    <li>Super Sudsy Hand Washes</li>
+                    <li>Valet & Fleet Fun</li>
+                    <li>Interior Deep Clean Groove</li>
+                    <li>Paint & Upholstery Wow</li>
+                </ul>
+                <a href="enquiry.html" class="button">Book Your Wash</a>
+                <a href="#" class="button dark-button" data-modal-target="bookingModal">Quick Book</a>
+            </div>
+            <div class="hero-image">
+                <!-- Responsive image: provide sizes + srcset. Replace the srcset sources with resized images (e.g. -480.jpg, -800.jpg) when available. -->
+                <img
+                    src="images/20250707_074915.jpg"
+                    srcset="images/20250707_074915.jpg 1x, images/20250707_074915.jpg 2x"
+                    sizes="(min-width: 900px) 420px, (min-width: 768px) 40vw, 100vw"
+                    alt="Welcome to Trinity Car Wash"
+                    class="img-responsive hero-img-fit hero-img-animate">
+            </div>
+        </section>
+        <section class="two-column">
+            <div class="slide-in-left">
+                <h3>Why Trinity?</h3>
+                <ul>
+                    <li>Our team is fun, fast, and friendly!</li>
+                    <li>Eco-friendly bubbles for a greener clean</li>
+                    <li>We treat every car like a superstar</li>
+                    <li>Comfy waiting lounge with Wi-Fi & coffee</li>
+                </ul>
+            </div>
+            <div class="slide-in-right">
+                <h3>What We Do</h3>
+                <ul>
+                    <li>Express Hand Washes</li>
+                    <li>Full Valet & Detailing</li>
+                    <li>Interior Deep Clean</li>
+                    <li>Fleet & Corporate Packages</li>
+                </ul>
+            </div>
+        </section>
+        <section class="card center pop-in">
+            <h3>What Our Fans Say</h3>
+            <blockquote>"I brought my car for a wash and left with a smile! The team is awesome."<br><span class="quote-author">– Priya M.</span></blockquote>
+            <blockquote>"Best car wash in Durban! My kids love the waiting area games."<br><span class="quote-author">– Sibusiso N.</span></blockquote>
+        </section>
+        <section class="two-column">
+            <div class="fade-in">
+                <h3>Find Us</h3>
+                <p>Clayfield Drive, Phoenix, Durban<br>Open Mon–Sat, ample parking for all!</p>
+            </div>
+            <div class="bounce-in">
+                <h3>Contact & Social</h3>
+                <p><strong>Phone:</strong> (031) 000-0000<br><strong>Email:</strong> info@trinitycarwash.co.za</p>
+                <p>Follow us on <a href="#" class="social-link">Facebook</a> for updates, fun, and giveaways!</p>
+            </div>
+        </section>
+    </main>
+    <!-- Booking modal (quick) -->
+    <div id="bookingModal" class="modal" aria-hidden="true">
+        <div class="modal-body">
+            <button class="modal-close" data-modal-close aria-label="Close">×</button>
+            <h3>Quick Book</h3>
+            <p>Fill a few details and we'll confirm your booking.</p>
+            <form action="enquiry.html" method="get" class="two-column form-gap">
+                <div>
+                    <label for="qb-name">Full Name</label>
+                    <input id="qb-name" name="name" type="text" required>
+                </div>
+                <div>
+                    <label for="qb-phone">Phone</label>
+                    <input id="qb-phone" name="phone" type="tel" required>
+                </div>
+                <div>
+                    <label for="qb-service">Service</label>
+                    <select id="qb-service" name="service">
+                        <option value="basic">Express Hand Wash - R80</option>
+                        <option value="valet">Full Valet - R150</option>
+                        <option value="premium">Premium Detail - R250</option>
+                    </select>
+                </div>
+                <div class="center full-width">
+                    <button type="submit" class="button">Continue to Booking</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <footer class="fade-in">
+        <p>&copy; 2025 Trinity Car Wash. All rights reserved. | Clayfield, Phoenix, Durban</p>
+    </footer>
+    <script src="scripts.js"></script>
+</body>
+</html>
